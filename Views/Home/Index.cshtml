@@ -1,0 +1,123 @@
+﻿
+@model List<Product>
+<main>
+    <section id="hero">
+        <div class="overlay"></div>
+        <div class="containerHero">
+            <h1>100% Fresh & Organic Foods</h1>
+            <h2>We deliver organic vegetables & fruits</h2>
+            <button>View Details</button>
+        </div>
+    </section>
+
+
+    <section id="info">
+        <div class="containerInfo">
+            <div class="cardInfo">
+                <a href="" class="iconInfo1 iconInfo"><i class="fa-solid fa-truck"></i></a>
+                <h3>Free Shipping</h3>
+                <span>On order over $100</span>
+            </div>
+
+            <div class="cardInfo">
+                <a href="" class="iconInfo2 iconInfo"><i class="fa-solid fa-carrot"></i></a>
+                <h3>Always Fresh</h3>
+                <span>Product well package</span>
+            </div>
+
+            <div class="cardInfo">
+                <a href="" class="iconInfo3 iconInfo"><i class="fa-solid fa-certificate"></i></a>
+                <h3>Superior Quality</h3>
+                <span>Quality Products</span>
+            </div>
+
+            <div class="cardInfo">
+                <a href="" class="iconInfo4 iconInfo"><i class="fa-regular fa-circle-question"></i></a>
+                <h3>Support</h3>
+                <span>24/7 Support</span>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="product">
+        <div class="containerProduct">
+            <div class="titleProduct">
+                <h2>Our Products</h2>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+            </div>
+
+            <div class="cardsProduct">
+                @foreach(var item in Model )
+                {
+                    <div class="productCard">
+                    <img src="~/assets/images/@item.imageURL" alt="product">
+                    <a href="">@item.Name</a>
+                    <span class="price">$@item.Price</span>
+                </div>
+                }
+            </div>
+        </div>
+
+    </section>
+
+    <section id="customer">
+        <div class="containerCustomer">
+            <div class="titleCustomer">
+                <span>Testimony</span>
+                <h2>Our satisfied customer says</h2>
+                <p class="description">
+                    Far far away, behind the word mountains, far from the countries Vokalia and
+                    Consonantia, there live the blind texts.
+                    Separated they live in
+                </p>
+            </div>
+
+            <div class="cardsCustomer">
+                <div class="customerCard">
+                    <img src="~/assets/images/imgi_24_person_1.jpg" alt="">
+                    <div class="textsCustomer">
+                        <p class="commentary">
+                            Far far away, behind the word mountains, far from the countries
+                            Vokalia and Consonantia,
+                            there live the blind texts.
+                        </p>
+                        <p class="name">Garreth Smith</p>
+                        <span>System Analyst</span>
+                    </div>
+                </div>
+
+                <div class="customerCard">
+                    <img src="~/assets/images/imgi_24_person_1.jpg" alt="">
+                    <div class="textsCustomer">
+                        <p class="commentary">
+                            Far far away, behind the word mountains, far from the countries
+                            Vokalia and Consonantia,
+                            there live the blind texts.
+                        </p>
+                        <p class="name">Garreth Smith</p>
+                        <span>System Analyst</span>
+                    </div>
+                </div>
+
+                <div class="customerCard">
+                    <img src="~/assets/images/imgi_24_person_1.jpg" alt="">
+                    <div class="textsCustomer">
+                        <p class="commentary">
+                            Far far away, behind the word mountains, far from the countries
+                            Vokalia and Consonantia,
+                            there live the blind texts.
+                        </p>
+                        <p class="name">Garreth Smith</p>
+                        <span>System Analyst</span>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+        </div>
+
+    </section>
+</main>

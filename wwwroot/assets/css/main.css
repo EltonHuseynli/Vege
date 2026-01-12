@@ -1,0 +1,409 @@
+* {
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header .containerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  height: 100%;
+}
+header .containerHeader .titleHeader {
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 36px;
+  color: #82AE46;
+  text-decoration: none;
+}
+header .containerHeader .rightHeader {
+  width: 45%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .containerHeader .rightHeader nav {
+  width: 80%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header .containerHeader .rightHeader nav ul {
+  list-style: none;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .containerHeader .rightHeader nav ul li a {
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 20px;
+  color: #000;
+  text-decoration: none;
+}
+header .containerHeader .rightHeader .cart {
+  width: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+}
+header .containerHeader .rightHeader .cart i {
+  font-size: 8px;
+}
+header .containerHeader .rightHeader .hamburger {
+  display: none;
+}
+
+#hero {
+  width: 100%;
+  height: 100vh;
+  background-image: url(/assets/images/imgi_15_bg_1.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+#hero .overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+#hero .containerHero {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  width: 70%;
+  height: 40%;
+  flex-direction: column;
+}
+#hero .containerHero h1 {
+  font-weight: 400;
+  font-size: 120px;
+  line-height: 155px;
+  color: #fff;
+  font-family: "Amatic SC", sans-serif;
+}
+#hero .containerHero h2 {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 18px;
+  color: #fff;
+  letter-spacing: 2;
+  text-transform: uppercase;
+}
+#hero .containerHero button {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fff;
+  padding: 7px 10px;
+  border-radius: 30px;
+  border: 1px solid #86B04D;
+  background-color: #86B04D;
+  cursor: pointer;
+}
+
+#info {
+  width: 100%;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#info .containerInfo {
+  width: 75%;
+  height: 80%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  align-items: center;
+  justify-items: center;
+}
+#info .containerInfo .cardInfo {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+}
+#info .containerInfo .cardInfo .iconInfo {
+  padding: 30px 30px;
+  border-radius: 50%;
+  background-color: #17a2b8;
+}
+#info .containerInfo .cardInfo .iconInfo i {
+  font-size: 40px;
+  color: #fff;
+}
+#info .containerInfo .cardInfo h3 {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 23px;
+  color: #000;
+}
+#info .containerInfo .cardInfo span {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 22px;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+#product {
+  width: 100%;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#product .containerProduct {
+  width: 80%;
+  padding: 40px 0;
+}
+#product .containerProduct .titleProduct {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  margin-bottom: 40px;
+}
+#product .containerProduct .titleProduct h2 {
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 60px;
+  color: #000;
+  margin-bottom: 20px;
+}
+#product .containerProduct .titleProduct p {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 27px;
+  color: #808080;
+}
+#product .containerProduct .cardsProduct {
+  width: 100%;
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  align-items: center;
+  justify-items: center;
+}
+#product .containerProduct .cardsProduct .productCard {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid lightgrey;
+  max-width: 300px;
+}
+#product .containerProduct .cardsProduct .productCard img {
+  width: 100%;
+  margin-bottom: 40px;
+}
+#product .containerProduct .cardsProduct .productCard a {
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 21px;
+  color: #000;
+  text-decoration: none;
+}
+#product .containerProduct .cardsProduct .productCard .price {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 27px;
+  color: #82AE46;
+  margin-top: 10px;
+}
+
+#customer {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#customer .containerCustomer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  width: 80%;
+  height: 95%;
+}
+#customer .containerCustomer .titleCustomer {
+  width: 50%;
+  text-align: center;
+  height: 25%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+#customer .containerCustomer .titleCustomer span {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 32px;
+  color: #82ae46;
+}
+#customer .containerCustomer .titleCustomer h2 {
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 60px;
+  color: #000;
+}
+#customer .containerCustomer .titleCustomer .description {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 17px;
+  color: #808080;
+}
+#customer .containerCustomer .cardsCustomer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  align-items: center;
+  justify-items: center;
+  width: 100%;
+  height: 73%;
+  gap: 20px;
+}
+#customer .containerCustomer .cardsCustomer .customerCard {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-direction: column;
+  width: 95%;
+  height: 90%;
+}
+#customer .containerCustomer .cardsCustomer .customerCard img {
+  width: 100px;
+  border-radius: 50%;
+  margin-top: 40px;
+}
+#customer .containerCustomer .cardsCustomer .customerCard .textsCustomer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  width: 80%;
+  height: 50%;
+}
+#customer .containerCustomer .cardsCustomer .customerCard .textsCustomer .commentary {
+  margin-bottom: 40px;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 27px;
+  color: rgba(0, 0, 0, 0.8);
+}
+#customer .containerCustomer .cardsCustomer .customerCard .textsCustomer .name {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 32px;
+  color: #000000;
+}
+#customer .containerCustomer .cardsCustomer .customerCard .textsCustomer span {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 22px;
+  color: rgba(0, 0, 0, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 2;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  height: 70px;
+}
+footer p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 25px;
+  color: #000;
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  header .containerHeader {
+    width: 95%;
+  }
+  header .containerHeader .rightHeader {
+    justify-content: flex-end;
+  }
+  header .containerHeader .rightHeader nav {
+    display: none;
+  }
+  header .containerHeader .rightHeader .cart {
+    display: none;
+  }
+  header .containerHeader .rightHeader .hamburger {
+    display: block;
+    text-decoration: none;
+    color: black;
+  }
+  #hero .containerHero {
+    height: 30%;
+    width: 95%;
+  }
+  #hero .containerHero h1 {
+    font-size: 40px;
+    line-height: 52px;
+  }
+  #hero .containerHero h2 {
+    font-size: 12px;
+  }
+  #info {
+    height: 130vh;
+  }
+  #customer {
+    height: 130vh;
+  }
+  #customer .containerCustomer {
+    width: 95%;
+  }
+  #customer .containerCustomer .titleCustomer {
+    width: 100%;
+    height: 30%;
+  }
+  #customer .containerCustomer .titleCustomer h2 {
+    font-size: 28px;
+    line-height: 42px;
+  }
+  #customer .containerCustomer .cardsCustomer .customerCard {
+    display: none;
+  }
+  #customer .containerCustomer .cardsCustomer .customerCard:first-child {
+    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}

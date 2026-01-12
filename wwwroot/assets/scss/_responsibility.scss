@@ -1,0 +1,77 @@
+@media screen and (min-width:300px) and (max-width:576px) {
+    header {
+        .containerHeader {
+            width: 95%;
+
+            .rightHeader {
+                justify-content: flex-end;
+
+                nav {
+                    display: none;
+                }
+
+                .cart {
+                    display: none;
+                }
+
+                .hamburger {
+                    display: block;
+                    text-decoration: none;
+                    color: black;
+
+                }
+            }
+        }
+    }
+
+    #hero {
+        .containerHero {
+            height: 30%;
+            width: 95%;
+
+            h1 {
+                font-size: 40px;
+                line-height: 52px;
+            }
+
+            h2 {
+                font-size: 12px;
+            }
+        }
+    }
+
+    #info {
+        height: 130vh;
+    }
+
+    #customer {
+        height: 130vh;
+
+        .containerCustomer {
+            width: 95%;
+
+            .titleCustomer {
+                width: 100%;
+                height: 30%;
+
+                h2 {
+                    font-size: 28px;
+                    line-height: 42px;
+                }
+            }
+
+            .cardsCustomer {
+                .customerCard {
+                    display: none;
+                }
+
+                .customerCard:first-child {
+                    display: block;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+            }
+        }
+    }
+}
